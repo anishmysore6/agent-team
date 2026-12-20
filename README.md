@@ -1,4 +1,4 @@
-# Agent Team
+# Agent Team 🤖
 
 **ENGR-126 Project 22: Agentic AI that Plans, Codes, Tests and Fixes.**
 
