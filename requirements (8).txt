@@ -1,0 +1,11 @@
+# Agent Team - Python packages
+#
+# There are none to install: agent_team.py uses only the Python standard
+# library (tkinter, ast, subprocess, urllib, csv, json, ...). tkinter ships
+# with the standard Windows Python installer.
+#
+# What you DO need (not installable with pip):
+#   - Python 3.8 or newer
+#   - Ollama running at http://localhost:11434 with at least one chat model
+#       ollama pull gemma4:e4b
+#       ollama pull qwen3:8b     (optional, for the model experiment)
